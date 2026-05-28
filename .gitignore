@@ -1,0 +1,125 @@
+# .gitignore for combined .NET and PHP repository
+
+# Visual Studio and Rider
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.dbmdl
+*.VC.db
+*.VC.VC.opendb
+
+# Build artifacts
+**/bin/
+**/obj/
+**/TestResults/
+**/*.user
+**/*.suo
+**/*.tmp
+*.tmp
+*.temp
+*.log
+*.vspscc
+*.vssscc
+
+# .NET runtime
+*.dll
+*.exe
+*.app
+*.apk
+*.msi
+*.pdb
+*.cache
+*.mdb
+*.ipch
+*.log
+*.vsix
+
+# Dotnet publish output
+publish/
+**/publish/
+
+# Visual Studio Code
+.vscode/
+.history/
+
+# NuGet packages
+**/packages/
+*.nupkg
+*.snupkg
+.nuget/packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# User-specific files
+*.db
+*.sql
+*.sqlite
+*.sqlite3
+*.db-journal
+*.env
+.env.*
+
+# IIS Express
+/.vs/**/applicationhost.config
+/.vs/**/iisexpress/**
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# PHP
+vendor/
+composer.lock
+composer.phar
+*.phar
+phpunit.xml
+phpunit.xml.dist
+phpunit.result.cache
+.phpunit.result.cache
+
+# Node / frontend
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.StackTrace
+
+# OneDrive / temp files
+~$*
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Backup files
+*.bak
+*.orig
+*.old
+*.swp
+*.swo
+*.swn
+*~
+
+# JetBrains
+*.iml
+.idea/
+
+# Optional local files
+appsettings.Development.json
+
+# Ignore published site outputs (when deployed locally)
+wwwroot/**/node_modules/

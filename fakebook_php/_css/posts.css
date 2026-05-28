@@ -1,0 +1,151 @@
+/* Card da publicação */
+.post {
+    margin: 8px 0;
+    background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.06);
+    overflow: hidden;
+}
+
+/* Cabeçalho do autor */
+.post-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px;
+}
+.avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #1f2937;
+    border: 1px solid var(--border);
+    flex: 0 0 auto;
+    overflow: hidden;
+}
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.author {
+    display: grid;
+    gap: 2px;
+}
+.author-name {
+    font-weight: 600;
+    letter-spacing: -0.01em;
+}
+.author-meta {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* Conteúdo de texto */
+.post-content {
+    padding: 0 16px 8px;
+    line-height: 1.7;
+    font-size: 16px;
+}
+.post-content p {
+    margin: 0;
+    white-space: pre-wrap;
+}
+
+/* Imagem da publicação (opcional) */
+.post-media {
+    margin: 0px 16px 8px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    background: #0b1225;
+}
+.post-media img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+/* Ações: likes/dislikes/comentários */
+.post-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px 16px;
+    border-top: 1px solid var(--border);
+    gap: 8px;
+}
+.actions-left, .actions-right {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex-wrap: wrap;
+}
+
+.post-actions .btn {
+    appearance: none;
+    border: 1px solid var(--border);
+    background: rgba(255,255,255,0.04);
+    color: var(--text);
+    border-radius: 12px;
+    padding: 10px 14px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: transform 120ms ease, background 120ms ease, box-shadow 120ms ease, border-color 120ms ease;
+    text-decoration: none;
+}
+.post-actions .btn:hover {
+    background: var(--hover);
+    transform: translateY(-1px);
+}
+.post-actions .btn svg { flex: 0 0 auto; }
+
+.post-actions .btn-like.active {
+    border-color: rgba(34,197,94,0.6);
+    box-shadow: 0 8px 20px rgba(34,197,94,0.25);
+    background: rgba(34,197,94,0.12);
+}
+.post-actions .btn-dislike.active {
+    border-color: rgba(239,68,68,0.6);
+    box-shadow: 0 8px 20px rgba(239,68,68,0.25);
+    background: rgba(239,68,68,0.12);
+}
+
+.count {
+    color: var(--muted);
+    font-weight: 600;
+}
+
+/* Link para login (se necessário) */
+.login-hint {
+    display: block;
+    margin: 8px 16px 16px;
+    color: var(--muted);
+    font-size: 13px;
+}
+.login-hint a {
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: none;
+}
+.login-hint a:hover {
+    text-decoration: underline;
+}
+
+/* Responsividade simples */
+@media (max-width: 480px) {
+    .post-actions {
+    flex-direction: column;
+    align-items: stretch;
+    }
+    .actions-left, .actions-right {
+    justify-content: space-between;
+    }
+}
